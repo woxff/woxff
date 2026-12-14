@@ -1,6 +1,6 @@
 ## woxff
 
-Security architect and engineer working on AI and agent security, cloud security,
+Security engineer working on AI and agent security, cloud security,
 runtime isolation, and policy-governed automation.
 
 I write about **bounded autonomy**: how a system can detect risk, reason about impact,
